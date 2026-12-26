@@ -1,0 +1,13 @@
+
+:root{--m:#7b0d1e;--g:#d4a017;--bg:#f2f2f2;--c:#fff;--t:#222}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 Georgia,serif;background:var(--bg);color:var(--t)}
+header{background:var(--m);color:#fff;border-bottom:5px solid var(--g);padding:14px 20px}h1{margin:0;font-size:1.3rem}
+main{max-width:900px;margin:auto;padding:16px}.card{background:var(--c);border:1px solid #ccc;padding:16px;margin-bottom:12px}
+button,select{font:inherit;padding:8px 14px;border:1px solid var(--m);background:#fff;color:var(--m);cursor:pointer;margin:3px;max-width:100%}
+.p{background:var(--m);color:#fff}button:focus-visible{outline:3px solid var(--g)}
+.opt{display:block;width:100%;text-align:left;color:var(--t);border-color:#bbb}.sel{border:3px solid var(--m);background:#fbf1d6}
+.ok{background:#dff0d8}.no{background:#f7d9d9}
+.vis{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:4px}.vis .opt{text-align:center}
+svg{max-width:100%;height:auto;vertical-align:middle}.row{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.pal button{width:44px;padding:6px}.pal .done{background:var(--m);color:#fff}.pal .mark{border:3px solid var(--g)}.pal .cur{outline:3px solid #222}
+meter{width:100%}small{color:#555}
